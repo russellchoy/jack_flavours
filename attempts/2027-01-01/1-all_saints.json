@@ -1,0 +1,9 @@
+{
+  "date": "2027-01-01",
+  "shop": "all_saints",
+  "status": "failed",
+  "fetched_utc": "2027-01-01T18:39:32.483728+00:00",
+  "warnings": [
+    "CalledProcessError"
+  ]
+}
